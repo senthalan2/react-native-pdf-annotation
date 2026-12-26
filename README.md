@@ -2,7 +2,7 @@
 
 # react-native-pdf-annotation
 
-The ```react-native-pdf-annotation``` NPM package provides PDF annotation for Android and iOS using [MuPDF]((https://github.com/ArtifexSoftware/mupdf/tree/34e18d127a02146e3415b33c4b67389ce1ddb614)). This package offers features such as `drawing on PDF pages`, `underlining text`, `highlighting text`, and `striking out text` in PDFs. Annotations can only be made on locally downloaded PDFs, as MuPDF supports local PDFs only.
+The ```react-native-pdf-annotation``` NPM package provides PDF annotation for Android and iOS using [MuPDF](https://github.com/ArtifexSoftware/mupdf/tree/34e18d127a02146e3415b33c4b67389ce1ddb614). This package offers features such as `drawing on PDF pages`, `underlining text`, `highlighting text`, and `striking out text` in PDFs. Annotations can only be made on locally downloaded PDFs, as MuPDF supports local PDFs only.
 
 Therefore, you need to install a file download package like `rn-fetch-blob` or `react-native-blob-util`. Refer to the [`rn-fetch-blob`](https://www.npmjs.com/package/rn-fetch-blob) or [`react-native-blob-util`](https://www.npmjs.com/package/react-native-blob-util) package installation guides to download PDF files from remote URLs.
 
